@@ -1,0 +1,9 @@
+.venv/
+chrome-profile/
+session.json
+go
+goʼ*
+debug/
+__pycache__/
+*.pyc
+.DS_Store
